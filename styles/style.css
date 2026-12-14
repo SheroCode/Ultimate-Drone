@@ -68,3 +68,19 @@ body {
   padding-bottom: 2px;
 }
 /* Hero section */
+#hero .hero-img {
+  border: 3px solid #e0e2e6;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 20%;
+}
+#hero .hero-img img {
+  width: 100%;
+  border-radius: 10px;
+}
+#hero .hero-content {
+  border-radius: 10px;
+  display: inline-block;
+  width: 50%;
+}
