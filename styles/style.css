@@ -6,6 +6,9 @@ a {
   text-decoration: none;
   cursor: pointer;
 }
+button {
+  cursor: pointer;
+}
 body {
   margin: 0;
   font-family: Helvetica;
@@ -15,7 +18,7 @@ body {
   clear: both;
 }
 .container {
-  width: 70%;
+  width: 78%;
   margin: auto;
 }
 /* Navbar styling */
@@ -54,7 +57,7 @@ body {
   float: right;
 }
 .nav-item {
-  padding: 0 14px;
+  margin-left: 15px;
   color: #333333;
   vertical-align: middle;
   line-height: 40px;
@@ -68,19 +71,98 @@ body {
   padding-bottom: 2px;
 }
 /* Hero section */
+#hero {
+  padding: 176px 0 93px;
+}
+#hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 60px;
+}
+#hero h1 span {
+  color: #8e51ff;
+}
+#hero .hero-content p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+#hero .hero-content .status span {
+  margin-right: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #fff;
+  background-color: #a684ff;
+  border-radius: 30px;
+  padding: 5px 10px;
+}
 #hero .hero-img {
   border: 3px solid #e0e2e6;
-  padding: 10px;
+  padding: 20px;
   border-radius: 10px;
   display: inline-block;
-  width: 20%;
+  width: 46%;
+  margin-right: 20px;
 }
 #hero .hero-img img {
   width: 100%;
-  border-radius: 10px;
+  border-radius: 15px;
 }
 #hero .hero-content {
   border-radius: 10px;
   display: inline-block;
   width: 50%;
+}
+#hero .buttons {
+}
+#hero button {
+  padding: 20px;
+  display: block;
+  width: 100%;
+  border-radius: 40px;
+}
+#hero button img {
+  width: 20px;
+  vertical-align: middle;
+}
+#hero .btn-add {
+  background-color: #8e51ff;
+  border: none;
+  transition: ease 0.3s;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+#hero .btn-add:hover,
+#hero .btn-wish:hover {
+  transform: scale(1.05);
+}
+#hero .btn-wish {
+  border: solid 2px #e0e2e6;
+  transition: ease 0.3s;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+}
+#hero .prices .original {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+}
+#hero .prices .sale {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+}
+#hero .prices .discount {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #e7000b;
+  background-color: #ffe2e2;
+  padding: 10px;
+  border-radius: 30px;
 }
