@@ -1,0 +1,70 @@
+/* global styling */
+* {
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+body {
+  margin: 0;
+  font-family: Helvetica;
+  color: #333333;
+}
+.clear-fix {
+  clear: both;
+}
+.container {
+  width: 70%;
+  margin: auto;
+}
+/* Navbar styling */
+.navbar {
+  background-color: #f5f3ff;
+  padding: 16px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  border-bottom: solid 1px #ddd6ff;
+}
+
+.navbar .logo {
+  float: left;
+}
+.navbar img {
+  width: 40px;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: #8e51ff;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.navbar .logo span {
+  font-size: 24px;
+  font-weight: 700;
+
+  color: #333;
+  vertical-align: middle;
+}
+
+.navbar .nav-items {
+  float: right;
+}
+.nav-item {
+  padding: 0 14px;
+  color: #333333;
+  vertical-align: middle;
+  line-height: 40px;
+}
+.nav-item:hover {
+  color: #8e51ff;
+}
+.nav-item.active {
+  border-bottom: #8e51ff 2px solid;
+  color: #8e51ff;
+  padding-bottom: 2px;
+}
+/* Hero section */
