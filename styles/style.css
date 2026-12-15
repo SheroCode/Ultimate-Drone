@@ -73,6 +73,32 @@ body {
 /* Hero section */
 #hero {
   padding: 176px 0 93px;
+  /* height: 100dvh; */
+}
+
+#hero .hero-img {
+  border: 3px solid #e0e2e6;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 46%;
+  margin-right: 20px;
+  position: relative;
+}
+#hero .hero-img span {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  background-color: #8e51ff;
+  font-weight: 700;
+  font-size: 14px;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 20px;
+}
+#hero .hero-img img {
+  width: 100%;
+  border-radius: 15px;
 }
 #hero h1 {
   font-size: 48px;
@@ -97,18 +123,7 @@ body {
   border-radius: 30px;
   padding: 5px 10px;
 }
-#hero .hero-img {
-  border: 3px solid #e0e2e6;
-  padding: 20px;
-  border-radius: 10px;
-  display: inline-block;
-  width: 46%;
-  margin-right: 20px;
-}
-#hero .hero-img img {
-  width: 100%;
-  border-radius: 15px;
-}
+
 #hero .hero-content {
   border-radius: 10px;
   display: inline-block;
